@@ -2,7 +2,7 @@
 
 Westerly, RI | 860-614-5085 | [Jacksmeehan@gmail.com](mailto:Jacksmeehan@gmail.com)
 
-![Photo of Jackson Meehan](headshot.jpg)
+![Photo of Jackson Meehan](IMG_9508.jpg)
 
 ## Summary
 
